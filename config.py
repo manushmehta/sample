@@ -8,4 +8,4 @@ def get_setting(key):
     return settings[key]
 
 def is_production():
-    return DEBUG_MODE
+    return not get_setting("debug")
