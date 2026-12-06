@@ -1,5 +1,5 @@
 import json
-import os
+# (Removed the unused 'import os' line)
 
 def format_name(name: int) -> str:
     return name.strip().lower()
