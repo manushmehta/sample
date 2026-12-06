@@ -10,5 +10,5 @@ def main():
     print(format_name(user))
     print(undefined_variable)
 
-if __name__ == "__main__"
+if __name__ == "__main__":
     main()
