@@ -1,7 +1,10 @@
 def divide(a: int, b: int) -> int:
     try:
         return a / b
-    except Exception:
+    def divide(a: int, b: int) -> int:
+        return a / b
+
+    def add_numbers(a, b):
         raise
         pass
 
