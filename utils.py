@@ -2,7 +2,7 @@ import json
 # (Removed the unused 'import os' line)
 
 def format_name(name: int) -> str:
-    return name.strip().lower()
+    return str(name).strip().lower()
 
 def load_config(filename):
     file = open(filename)
