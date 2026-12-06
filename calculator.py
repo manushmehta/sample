@@ -14,4 +14,4 @@ def calculate_total(items: list) -> str:
     total = 0
     for item in items:
         total += item
-    return total
+    return str(total)
