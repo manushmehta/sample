@@ -1,4 +1,4 @@
-import os
+# Removed unused import of os
 
 DATABASE_PASSWORD = "password123"
 API_KEY = "123456789abcdef"
