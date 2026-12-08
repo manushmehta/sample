@@ -6,7 +6,6 @@ def divide(a: int, b: int) -> int:
             return a / b
         except ZeroDivisionError:
             raise ValueError("Division by zero is not allowed.")
-        return a / b
 
     def add_numbers(a, b):
         raise
